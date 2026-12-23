@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://www.youtube.com/@suryakunju"><img src="assets/btn-youtube.webp" height="46" alt="YouTube"></a>
   <a href="https://suryakunju.com"><img src="assets/btn-website.webp" height="46" alt="suryakunju.com"></a>
+  <a href="https://www.linkedin.com/in/suryakunju/"><img src="assets/btn-linkedin.webp" height="46" alt="LinkedIn"></a>
   <a href="https://github.com/suryakunju/ai-with-surya/stargazers"><img src="https://img.shields.io/github/stars/suryakunju/ai-with-surya?style=for-the-badge&logo=github&color=8FE8D2&labelColor=1B1748" height="40" alt="GitHub stars"></a>
 </p>
 
@@ -109,7 +110,7 @@ Each folder goes with one **AI with Surya** video and helps you try it yourself:
 
 I'm Surya. I've spent 22 years in data, analytics, machine learning and AI, and I teach AI in executive education programs. On YouTube I test new AI tools on real jobs and explain them simply, so you know what's worth your time.
 
-**[Subscribe on YouTube](https://www.youtube.com/@suryakunju)** · **[suryakunju.com](https://suryakunju.com)**
+**[Subscribe on YouTube](https://www.youtube.com/@suryakunju)** · **[suryakunju.com](https://suryakunju.com)** · **[LinkedIn](https://www.linkedin.com/in/suryakunju/)**
 
 ---
 

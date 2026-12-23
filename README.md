@@ -1,4 +1,4 @@
-<a href="https://www.youtube.com/@suryakunju"><img src="assets/hero-repo.webp" width="100%" alt="Take my prompts. They're free. Prompts, skills and steps from my AI with Surya videos."></a>
+<a href="https://www.youtube.com/@suryakunju"><img src="assets/hero-surya.webp" width="100%" alt="Take my prompts. They're free. Prompts, skills and steps from my AI with Surya videos."></a>
 
 <p align="center">
   <a href="https://www.youtube.com/@suryakunju"><img src="assets/btn-youtube.webp" height="46" alt="YouTube"></a>

@@ -1,57 +1,74 @@
-<p align="center">
-  <a href="https://www.youtube.com/@suryakunju"><img src="assets/banner.svg" alt="AI with Surya: prompts, skills and templates from every video" width="100%"></a>
-</p>
+<a href="https://www.youtube.com/@suryakunju"><img src="assets/hero-repo.webp" width="100%" alt="Take my prompts. They're free. Prompts, skills and steps from my AI with Surya videos."></a>
 
 <p align="center">
-  <a href="https://www.youtube.com/@suryakunju"><img src="https://img.shields.io/badge/YouTube-AI%20with%20Surya-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="AI with Surya on YouTube"></a>
-  <a href="https://github.com/suryakunju/ai-with-surya/stargazers"><img src="https://img.shields.io/github/stars/suryakunju/ai-with-surya?style=for-the-badge&logo=github&color=22d3ee" alt="GitHub stars"></a>
+  <a href="https://www.youtube.com/@suryakunju"><img src="assets/btn-youtube.webp" height="46" alt="YouTube"></a>
+  <a href="https://suryakunju.com"><img src="assets/btn-website.webp" height="46" alt="suryakunju.com"></a>
+  <a href="https://github.com/suryakunju/ai-with-surya/stargazers"><img src="https://img.shields.io/github/stars/suryakunju/ai-with-surya?style=for-the-badge&logo=github&color=8FE8D2&labelColor=1B1748" height="40" alt="GitHub stars"></a>
 </p>
+
+Each folder goes with one **AI with Surya** video and helps you try it yourself: the steps, the links, and the prompts I used. You don't need to write code.
+
+**⭐ Star it now, so you can find it when you need it.**
+
+## Try one now
 
 <p align="center">
-  <b>Every video on the channel, in a form you can copy and use.</b><br>
-  The prompts I read on screen, the skills and templates I build with, and the steps to make them work for you.
+  <a href="videos/2026-11-22-google-ai-studio-for-normal-people"><img src="assets/card-app.webp" width="270" alt="Build an app by describing it"></a>
+  <a href="videos/2026-01-24-antigravity-remotion-video-skills"><img src="assets/card-video.webp" width="270" alt="Make a video by writing a prompt"></a>
+  <a href="videos/2026-09-04-google-timesfm-3"><img src="assets/card-forecast.webp" width="270" alt="Forecast sales, no training needed"></a>
+  <a href="videos/2026-12-07-antigravity-orchestrator-teams"><img src="assets/card-agents.webp" width="270" alt="Pick the right team of AI agents"></a>
+  <a href="videos/2026-11-24-google-tabletop"><img src="assets/card-everyday.webp" width="270" alt="Plan with your whole group"></a>
+  <a href="videos/2026-09-24-gemini-3-8-tts-voices"><img src="assets/card-voice.webp" width="270" alt="Direct an AI voice like an actor"></a>
 </p>
 
----
+## What do you want to do?
 
-## What this is
+### Build apps and sites
 
-I make videos on **AI with Surya** almost every day, about new AI tools and how to use them for real work. I explain them in plain English, for people who build things with AI but don't want to write code.
+- **[Google AI Studio for normal people](videos/2026-11-22-google-ai-studio-for-normal-people/)** · [watch](https://www.youtube.com/watch?v=zduchgrDTmY)
+- **[Antigravity + Stitch: the loop that builds a whole site](videos/2026-01-31-antigravity-stitch-loop/)** · [watch](https://www.youtube.com/watch?v=AUNzWyjYIi0)
+- **[Google Stitch CLI + Loop, tried in Antigravity](videos/2026-10-25-google-stitch-cli-and-loop/)** · [watch](https://www.youtube.com/watch?v=_IHQ-LoGl9I)
+- **[10 GitHub repos you need with Antigravity](videos/2026-12-06-10-github-repos-for-antigravity/)** · [watch](https://www.youtube.com/watch?v=8aL_Dk93oVE)
 
-Viewers kept asking the same thing in the comments: *"Where can I get that prompt?"* This repo is the answer. Every video gets a folder with what you need to try it yourself:
+### Make videos
 
-- **The prompts**, word for word, exactly as I used them
-- **Skills and templates** you can drop into Claude, Gemini or Google Antigravity
-- **Sample data** to practice on
-- **The steps**, with where to click
-- **What it costs** to run, and which plan you need
-- **The video**, so you can watch it work first
+- **[Antigravity + Remotion: make videos by writing a prompt](videos/2026-01-24-antigravity-remotion-video-skills/)** · [watch](https://www.youtube.com/watch?v=l5L3iZzk408)
+- **[9 free GitHub repos that turn Google Antigravity into a video studio](videos/2026-12-13-9-free-repos-antigravity-video-studio/)**
+- **[Gemini can edit your videos now](videos/2026-11-27-gemini-api-edits-video/)** · [watch](https://www.youtube.com/watch?v=F4LsQiDBF_8)
 
-<p align="center">
-  <img src="assets/how-it-works.svg" alt="How it works: watch the video, copy from the folder, build it for your job" width="100%">
-</p>
+### Forecast and work with data
 
-## Start with the most-watched videos
+- **[Google TimesFM-3 vs classical forecasting](videos/2026-09-04-google-timesfm-3/)** · [watch](https://www.youtube.com/watch?v=_tB4pdy9VJw)
+- **[Google TabFM: machine learning without training](videos/2026-07-19-google-tabfm/)** · [watch](https://www.youtube.com/watch?v=XwYPRLMLcNs)
+- **[Mitra-v2 vs TabFM: Amazon's tabular model trained on zero real data](videos/2026-09-19-amazon-mitra-v2-vs-tabfm/)** · [watch](https://www.youtube.com/watch?v=l6os-gJHWeU)
+- **[Gemini Decision 1: Google's decision model](videos/2026-11-12-gemini-decision-1/)** · [watch](https://www.youtube.com/watch?v=N0v0sY43o7I)
 
-<table>
-  <tr>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=XwYPRLMLcNs"><img src="https://i.ytimg.com/vi/XwYPRLMLcNs/mqdefault.jpg" alt="Google TabFM"></a><br><b>Google TabFM</b><br><sub>Machine learning without training</sub></td>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=_tB4pdy9VJw"><img src="https://i.ytimg.com/vi/_tB4pdy9VJw/mqdefault.jpg" alt="TimesFM-3"></a><br><b>TimesFM-3 vs classical forecasting</b><br><sub>Forecasting without training</sub></td>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=l5L3iZzk408"><img src="https://i.ytimg.com/vi/l5L3iZzk408/mqdefault.jpg" alt="Antigravity and Remotion"></a><br><b>Antigravity + Remotion</b><br><sub>Make videos with code</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=p_4VPYx9Lgg"><img src="https://i.ytimg.com/vi/p_4VPYx9Lgg/mqdefault.jpg" alt="Gemini Notebook"></a><br><b>Gemini Notebook</b><br><sub>6 new features</sub></td>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=DlVMMLmmTOA"><img src="https://i.ytimg.com/vi/DlVMMLmmTOA/mqdefault.jpg" alt="Gemini File Search"></a><br><b>Gemini File Search</b><br><sub>Chat with your own files</sub></td>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=HANILv4mTzk"><img src="https://i.ytimg.com/vi/HANILv4mTzk/mqdefault.jpg" alt="7 ways to run AI agents"></a><br><b>7 ways to run AI agents</b><br><sub>And when not to</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=Xj8qsdO79SU"><img src="https://i.ytimg.com/vi/Xj8qsdO79SU/mqdefault.jpg" alt="Antigravity rate limit fixes"></a><br><b>Antigravity rate limits</b><br><sub>5 fixes that saved me 4X</sub></td>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=wshiKvOAwP0"><img src="https://i.ytimg.com/vi/wshiKvOAwP0/mqdefault.jpg" alt="Gemini TTS"></a><br><b>Gemini 3.8 TTS</b><br><sub>AI voices you can direct</sub></td>
-    <td width="33%" align="center"><a href="https://www.youtube.com/watch?v=AUNzWyjYIi0"><img src="https://i.ytimg.com/vi/AUNzWyjYIi0/mqdefault.jpg" alt="Antigravity and Stitch"></a><br><b>Antigravity + Stitch loop</b><br><sub>A site that builds itself</sub></td>
-  </tr>
-</table>
+### Run AI agents
 
-## Every video, with its folder
+- **[I tested every Antigravity Orchestrator team so you don't have to](videos/2026-12-07-antigravity-orchestrator-teams/)** · [watch](https://www.youtube.com/watch?v=yo12aLljVyY)
+- **[Google Antigravity: 7 ways to run AI agents (and when not to)](videos/2026-11-21-antigravity-7-ways-to-run-agents/)** · [watch](https://www.youtube.com/watch?v=HANILv4mTzk)
+- **[10 Google Antigravity features most people never turn on](videos/2026-11-29-antigravity-10-features/)** · [watch](https://www.youtube.com/watch?v=Ypgy7hqucQ0)
+- **[How to use Antigravity CLI better than 99% of people](videos/2026-12-02-antigravity-cli/)** · [watch](https://www.youtube.com/watch?v=z0PfYBZ5z-o)
+- **[Google Antigravity rate limit: 5 fixes that saved me 4X](videos/2026-12-05-antigravity-rate-limit/)** · [watch](https://www.youtube.com/watch?v=Xj8qsdO79SU)
+- **[Google WikiSkill: an agent that learns your company's rules](videos/2026-09-12-google-wikiskill/)** · [watch](https://www.youtube.com/watch?v=ewxQLr7IxzY)
+
+### Get everyday work done
+
+- **[Google Tabletop: AI apps your whole group uses at once](videos/2026-11-24-google-tabletop/)** · [watch](https://www.youtube.com/watch?v=IuLx65nSyB4)
+- **[Gemini Tasks: Gemini's free personal agent](videos/2026-11-30-gemini-tasks-personal-agent/)** · [watch](https://www.youtube.com/watch?v=IFHOF2MHm-E)
+- **[Gemini Notebook just got 6 new features](videos/2026-10-03-gemini-notebook-6-features/)** · [watch](https://www.youtube.com/watch?v=p_4VPYx9Lgg)
+- **[The end of Gems: how to use the new Gemini Skills](videos/2026-10-18-gemini-skills-end-of-gems/)** · [watch](https://www.youtube.com/watch?v=oLyn5qBRsC0)
+- **[Gemini Gems with NotebookLM and Opal](videos/2025-12-31-gemini-gems-notebooklm-opal/)** · [watch](https://www.youtube.com/watch?v=X0ecbCwSr10)
+- **[Gemini's File Search tool: chat with your own files](videos/2025-11-08-gemini-file-search/)** · [watch](https://www.youtube.com/watch?v=DlVMMLmmTOA)
+- **[Open Knowledge Format (OKF): Google's new AI standard](videos/2026-06-18-open-knowledge-format-okf/)** · [watch](https://www.youtube.com/watch?v=wczuwg9EZdg)
+
+### Work with voice
+
+- **[Gemini 3.8 TTS: AI voices you can direct like actors](videos/2026-09-24-gemini-3-8-tts-voices/)** · [watch](https://www.youtube.com/watch?v=wshiKvOAwP0)
+- **[Gemini 4 Live speaks before you ask](videos/2026-12-03-gemini-4-live-and-live-translate/)** · [watch](https://www.youtube.com/watch?v=J9ATZajHujo)
+
+<details>
+<summary><b>See all the folders by date</b></summary>
 
 | Date | Video | Folder |
 |---|---|---|
@@ -82,13 +99,15 @@ Viewers kept asking the same thing in the comments: *"Where can I get that promp
 | Dec 31, 2025 | [Gemini Gems with NotebookLM and Opal](https://www.youtube.com/watch?v=X0ecbCwSr10) | [open](videos/2025-12-31-gemini-gems-notebooklm-opal/) |
 | Nov 8, 2025 | [Gemini's File Search tool: chat with your own files](https://www.youtube.com/watch?v=DlVMMLmmTOA) | [open](videos/2025-11-08-gemini-file-search/) |
 
+</details>
+
+<a href="https://github.com/suryakunju/ai-with-surya"><img src="assets/star.webp" width="100%" alt="Useful? Give it a star. You'll find it again when you need it."></a>
+
 ## About me
 
 I'm Surya. I've spent 22 years in data, analytics, machine learning and AI, and I teach AI in executive education programs. On YouTube I test new AI tools on real jobs and explain them simply, so you know what's worth your time.
 
 **[Subscribe on YouTube](https://www.youtube.com/@suryakunju)** · **[suryakunju.com](https://suryakunju.com)**
-
-If this repo saves you time, a ⭐ helps other people find it.
 
 ---
 

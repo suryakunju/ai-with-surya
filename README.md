@@ -105,6 +105,8 @@ Each folder goes with one **AI with Surya** video and helps you try it yourself:
 
 ## About me
 
+<img src="assets/surya.webp" width="230" align="right" alt="Surya">
+
 I'm Surya. I've spent 22 years in data, analytics, machine learning and AI, and I teach AI in executive education programs. On YouTube I test new AI tools on real jobs and explain them simply, so you know what's worth your time.
 
 **[Subscribe on YouTube](https://www.youtube.com/@suryakunju)** · **[suryakunju.com](https://suryakunju.com)**

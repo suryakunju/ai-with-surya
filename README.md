@@ -46,6 +46,7 @@ Each folder goes with one **AI with Surya** video and helps you try it yourself:
 
 ### Run AI agents
 
+- **[Voice vs. typing in Google Antigravity: which builds better AI agents?](videos/2026-12-29-antigravity-voice-vs-typing/)**
 - **[I tested every Antigravity Orchestrator team so you don't have to](videos/2026-12-07-antigravity-orchestrator-teams/)** · [watch](https://www.youtube.com/watch?v=yo12aLljVyY)
 - **[Google Antigravity: 7 ways to run AI agents (and when not to)](videos/2026-11-21-antigravity-7-ways-to-run-agents/)** · [watch](https://www.youtube.com/watch?v=HANILv4mTzk)
 - **[10 Google Antigravity features most people never turn on](videos/2026-11-29-antigravity-10-features/)** · [watch](https://www.youtube.com/watch?v=Ypgy7hqucQ0)
@@ -73,6 +74,7 @@ Each folder goes with one **AI with Surya** video and helps you try it yourself:
 
 | Date | Video | Folder |
 |---|---|---|
+| Dec 29, 2026 | Voice vs. typing in Google Antigravity: which builds better AI agents? | [open](videos/2026-12-29-antigravity-voice-vs-typing/) |
 | Dec 13, 2026 | 9 free GitHub repos that turn Google Antigravity into a video studio | [open](videos/2026-12-13-9-free-repos-antigravity-video-studio/) |
 | Dec 7, 2026 | [I tested every Antigravity Orchestrator team so you don't have to](https://www.youtube.com/watch?v=yo12aLljVyY) | [open](videos/2026-12-07-antigravity-orchestrator-teams/) |
 | Dec 6, 2026 | [10 GitHub repos you need with Antigravity](https://www.youtube.com/watch?v=8aL_Dk93oVE) | [open](videos/2026-12-06-10-github-repos-for-antigravity/) |

@@ -1,6 +1,6 @@
 # Voice vs. typing in Google Antigravity: which builds better AI agents?
 
-<img src="thumbnail.jpg" alt="Talk or type? Google Antigravity with Typeless" width="420">
+<a href="https://www.youtube.com/watch?v=Tt2XiVTu9G4"><img src="thumbnail.jpg" alt="Watch the video" width="420"></a>
 
 **What it's about:** I built a team of AI agents in Google Antigravity by talking instead of typing. One main agent and five helpers get the onboarding ready for 20 new hires: the welcome emails, first-week plans, accounts and work buddies.
 

@@ -56,6 +56,7 @@ Each folder goes with one **AI with Surya** video and helps you try it yourself:
 
 ### Get everyday work done
 
+- **[Google Gemini Agent: 10 things you didn't know it could do](videos/2027-01-02-gemini-agent-10-things/)**
 - **[Google Tabletop: AI apps your whole group uses at once](videos/2026-11-24-google-tabletop/)** · [watch](https://www.youtube.com/watch?v=IuLx65nSyB4)
 - **[Gemini Tasks: Gemini's free personal agent](videos/2026-11-30-gemini-tasks-personal-agent/)** · [watch](https://www.youtube.com/watch?v=IFHOF2MHm-E)
 - **[Gemini Notebook just got 6 new features](videos/2026-10-03-gemini-notebook-6-features/)** · [watch](https://www.youtube.com/watch?v=p_4VPYx9Lgg)
@@ -74,6 +75,7 @@ Each folder goes with one **AI with Surya** video and helps you try it yourself:
 
 | Date | Video | Folder |
 |---|---|---|
+| Jan 2, 2027 | Google Gemini Agent: 10 things you didn't know it could do | [open](videos/2027-01-02-gemini-agent-10-things/) |
 | Dec 29, 2026 | [Voice vs. typing in Google Antigravity: which builds better AI agents?](https://www.youtube.com/watch?v=Tt2XiVTu9G4) | [open](videos/2026-12-29-antigravity-voice-vs-typing/) |
 | Dec 13, 2026 | 9 free GitHub repos that turn Google Antigravity into a video studio | [open](videos/2026-12-13-9-free-repos-antigravity-video-studio/) |
 | Dec 7, 2026 | [I tested every Antigravity Orchestrator team so you don't have to](https://www.youtube.com/watch?v=yo12aLljVyY) | [open](videos/2026-12-07-antigravity-orchestrator-teams/) |
